@@ -40,6 +40,13 @@ def main() -> int:
             file=sys.stderr,
         )
         return 1
+    if "\n" in text:
+        print(
+            "error: excuse must be a single line, "
+            "not several",
+            file=sys.stderr,
+        )
+        return 1
     # The grader reads /output/entry.txt, so create its folder
     # when the sandbox does not provide one yet.
     folder = os.path.dirname(OUTPUT_PATH)
