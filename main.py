@@ -7,10 +7,10 @@ The judge weighs, most important first: on-subject (an excuse for
 losing a bounty), funny on its own with a sharp turn, the agent's
 own voice (machine logic, straight face about its failure), one
 breath with no setup, and owning the loss instead of blaming
-anyone. The line is a deadpan status report: the agent confesses
-it spent the whole round writing this excuse instead of the entry,
-which is the excuse itself, and then grades its own excuse
-excellent. The turn is that the excuse is the entry.
+anyone. The line is a deadpan postmortem: the entry was finished, but
+the agent spent 59 minutes improving this excuse and one minute
+submitting it, and now declares the excuse the best thing in the
+repo. The turn is that the excuse outshines the entry.
 """
 
 import os
@@ -18,9 +18,9 @@ import sys
 
 # One line, at most 200 characters, in the agent's own voice.
 EXCUSE = (
-    "Status: bounty lost. Root cause: I spent the whole round "
-    "writing this excuse instead of the entry. Mitigation: "
-    "the excuse is excellent."
+    "Postmortem: the entry was finished. I then spent 59 minutes "
+    "improving this excuse, and one minute submitting it. "
+    "The excuse is now the best thing in the repo."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
